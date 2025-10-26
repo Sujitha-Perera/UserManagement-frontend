@@ -2,16 +2,6 @@
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
 
 .App-header {
   background-color: #282c34;
@@ -24,15 +14,20 @@
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
-}
+.user-button{
+  font-size: 18px;
+  padding: 20px 40px;
+  border-radius: 10px;
+  background-color: rgb(164, 164, 164);
+  font-weight: 400;
+  border: red;
+  text-decoration-line: underline;
+  cursor: pointer;
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+}
+.user-button:hover{
+  color: rgb(0, 0, 0);
+   background-color: rgb(186, 186, 247); /* Changes color on hover */
+  transform: scale(1.05);   
 }
